@@ -1,0 +1,16 @@
+{
+  "name": "Feral",
+  "short_name": "Feral",
+  "description": "Ten minutes a day to move freely, with only a floor and a wall.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0f09",
+  "theme_color": "#0a0f09",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
