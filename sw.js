@@ -11,7 +11,7 @@ self.addEventListener('activate', (e) => {
 })
 self.addEventListener('fetch', (e) => {
   const r = e.request
-  if (r.method !== 'GET' || !r.url.startsWith(self.registration.scope) || r.url.endsWith('-tall.bin') || r.url.endsWith('-wide.bin')) return // the film keeps itself (src/film.js)
+  if (r.method !== 'GET' || !r.url.startsWith(self.registration.scope) || r.url.endsWith('.mp4')) return // the film keeps itself (src/film.js)
   const key = r.mode === 'navigate' ? './' : r
   e.respondWith(caches.open(BOX).then(async (c) => {
     const kept = await c.match(key)
